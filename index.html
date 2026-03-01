@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Oliveira Dev</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= PROGRESS BAR ================= -->
+     <div id="scroll-progress"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">OliveiraDev</h1>
+
+            <!-- Botão Dark/Light Mode -->
+            <button id="theme-toggle">🌙</button>
+
+            <!-- Botão Mobile -->
+            <div class="menu-toggle" id="menu-toggle">
+                ☰
+            </div>
+
+            <!-- Links -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="nav-link">Início</a></li>
+                <li><a href="#features" class="nav-link">Funcionalidades</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+
+        <div class="hero-content fade-in">
+            <h1>Construo Experiências Digitais de Alto Impacto</h1>
+            <p>Websites modernos, rápidos e profissionais que destacam marcas no mundo digital.</p>
+            <a href="#projects" class="cta-button">Ver Projetos</a>
+        </div>
+
+    </section>
+
+
+    <!-- ================= FEATURES ================= -->
+    <section id="features" class="features fade-in">
+        <h2>O que este site tem?</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Design Moderno</h3>
+                <p>Visual limpo e profissional.</p>
+            </div>
+
+            <div class="card">
+                <h3>Dark Mode</h3>
+                <p>Modo claro e escuro funcional.</p>
+            </div>
+
+            <div class="card">
+                <h3>Animações</h3>
+                <p>Efeitos suaves ao fazer scroll.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= PROJETOS ================= -->
+     <section id="projects" class="projects fade-in">
+
+        <h2>Os Meus Projetos</h2>
+
+        <!-- Filtros -->
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="app">Apps</button>
+        </div>
+
+        <div class="project-grid">
+            
+            <div class="project-card" data-category="web">
+                <img src="https://via.placeholder.com/300x200" alt="Projeto 1">
+                <div class="project-info">
+                    <h3>Website Moderno</h3>
+                    <p>Desenvolvido com HTML, CSS e JS.</p>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="app">
+                <img src="https://via.placeholder.com/300x200" alt="Projeto 2">
+                <div class="project-info">
+                    <h3>Aplicação Mobile</h3>
+                    <p>Interface responsiva e funcional.</p>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="web">
+                <img src="https://via.placeholder.com/300x200" alt="Projeto 3">
+                <div class="project-info">
+                    <h3>Landing Page</h3>
+                    <p>Otimizada para conversão.</p>
+                </div>
+            </div>
+
+        </div>
+        
+     </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact fade-in">
+        <h2>Contacto</h2>
+        <p>Queres trabalhar comigo? Preenche o formulário.</p>
+
+
+
+        <form id ="contact-form" class="contact-form">
+
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <!-- Loading spinner -->
+            <div id="form-loading" class="form-loading"></div>
+
+            <!-- Mensagem de feedback -->
+            <p id="form-message" class="form-message"></p>
+
+            <button type="submit">Enviar Mensagem</button>
+      
+        </form>
+        
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>© 2026 OliveiraDev. Todos os direitos reservados.</p>
+    </footer>
+
+
+    <!-- ================= MODAL ================= -->
+    <div id="project-modal" class="modal">
+
+        <div class="modal-content">
+            <span class="close-modal">&times</span>
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
